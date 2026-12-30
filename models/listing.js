@@ -6,15 +6,15 @@ const listingSchema = mongoose.Schema({
     },
     description: String,
     image: {
-    filename: {
-        type: String,
-        default: "listingimage"
+        filename: {
+            type: String,
+            default: "listingimage"
+        },
+        url: {
+            type: String,
+            default: "https://example.com/default-image.jpg"
+        }
     },
-    url: {
-        type: String,
-        default: "https://example.com/default-image.jpg"
-    }
-},
     price:Number,
     location:String,
     country:String,
